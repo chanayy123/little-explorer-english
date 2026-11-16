@@ -2372,7 +2372,364 @@
           "help": "找到雪，把它送到冬日小广场。"
         }
       ]
+    },
+    {
+      "id": "2026-11-23-hat",
+      "date": "2026-11-23",
+      "type": "word",
+      "theme": "出门穿衣小队",
+      "title": "戴上小帽子",
+      "word": "hat",
+      "meaning": "帽子",
+      "ipa": "/hæt/",
+      "phonics": "hat 开头的 h 要轻轻呼气，a 发短短的 /æ/，最后读清 t。",
+      "context": "出门前戴在头上遮阳或保暖的帽子，可以叫 hat。",
+      "phrases": [
+        {
+          "text": "This is my hat.",
+          "translation": "这是我的帽子。",
+          "action": "指一指自己的帽子或帽子图片"
+        },
+        {
+          "text": "I put on my hat.",
+          "translation": "我戴上帽子。",
+          "action": "做一个把帽子戴到头上的动作"
+        }
+      ],
+      "realTask": "找一顶帽子或帽子图片，指着说 This is my hat.，再做戴帽子的动作。",
+      "art": "hat",
+      "choices": [
+        "hat",
+        "shirt",
+        "shoe"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-11-20-snow",
+        "2026-11-13-mouth"
+      ]
+    },
+    {
+      "id": "2026-11-24-shirt",
+      "date": "2026-11-24",
+      "type": "word",
+      "theme": "出门穿衣小队",
+      "title": "找到今天的上衣",
+      "word": "shirt",
+      "meaning": "衬衫；上衣",
+      "ipa": "/ʃɝːt/",
+      "phonics": "shirt 开头的 sh 发 /ʃ/，像轻轻说“嘘”，中间的 ir 连起来读。",
+      "context": "穿在上身、有袖子的衬衫或上衣，常常可以叫 shirt。",
+      "phrases": [
+        {
+          "text": "This is my shirt.",
+          "translation": "这是我的上衣。",
+          "action": "轻轻指一指自己的上衣"
+        },
+        {
+          "text": "I put on my shirt.",
+          "translation": "我穿上上衣。",
+          "action": "做一个把手伸进衣袖的动作"
+        }
+      ],
+      "realTask": "从衣柜里找一件上衣，轻轻指着说 This is my shirt.。",
+      "art": "shirt",
+      "choices": [
+        "shirt",
+        "coat",
+        "hat"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-11-23-hat",
+        "2026-10-19-book"
+      ]
+    },
+    {
+      "id": "2026-11-25-coat",
+      "date": "2026-11-25",
+      "type": "word",
+      "theme": "出门穿衣小队",
+      "title": "穿上暖暖外套",
+      "word": "coat",
+      "meaning": "外套",
+      "ipa": "/koʊt/",
+      "phonics": "coat 开头读清 c，oa 在这里发长长的 /oʊ/，最后读清 t。",
+      "context": "天气凉时穿在其他衣服外面的外套，可以叫 coat。",
+      "phrases": [
+        {
+          "text": "This is my coat.",
+          "translation": "这是我的外套。",
+          "action": "指一指外套"
+        },
+        {
+          "text": "My coat is warm.",
+          "translation": "我的外套很暖和。",
+          "action": "双手轻轻抱住肩膀"
+        }
+      ],
+      "realTask": "找一件外套，摸一摸衣料，再说 My coat is warm.。",
+      "art": "coat",
+      "choices": [
+        "coat",
+        "shirt",
+        "sock"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-11-24-shirt",
+        "2026-11-20-snow"
+      ]
+    },
+    {
+      "id": "2026-11-26-shoe",
+      "date": "2026-11-26",
+      "type": "word",
+      "theme": "出门穿衣小队",
+      "title": "鞋子准备出发",
+      "word": "shoe",
+      "meaning": "鞋",
+      "ipa": "/ʃuː/",
+      "phonics": "shoe 开头的 sh 发 /ʃ/，后面的 oe 合起来读长长的 /uː/。",
+      "context": "穿在脚上、保护双脚的一只鞋，可以叫 shoe。",
+      "phrases": [
+        {
+          "text": "This is my shoe.",
+          "translation": "这是我的鞋。",
+          "action": "指一指自己的一只鞋"
+        },
+        {
+          "text": "I put on my shoe.",
+          "translation": "我穿上鞋。",
+          "action": "做一个把脚伸进鞋里的动作"
+        }
+      ],
+      "realTask": "找出自己的一只鞋，指着说 This is my shoe.，再把鞋放整齐。",
+      "art": "shoe",
+      "choices": [
+        "shoe",
+        "sock",
+        "hat"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-11-25-coat",
+        "2026-10-22-ball"
+      ]
+    },
+    {
+      "id": "2026-11-27-sock",
+      "date": "2026-11-27",
+      "type": "word",
+      "theme": "出门穿衣小队",
+      "title": "袜子配成一双",
+      "word": "sock",
+      "meaning": "袜子",
+      "ipa": "/sɑːk/",
+      "phonics": "sock 开头的 s 像轻轻吹气，o 发短短的 /ɑː/，最后读清 ck。",
+      "context": "穿鞋前套在脚上的一只袜子，可以叫 sock。",
+      "phrases": [
+        {
+          "text": "This is my sock.",
+          "translation": "这是我的袜子。",
+          "action": "拿起或指一指一只袜子"
+        },
+        {
+          "text": "I put on my sock.",
+          "translation": "我穿上袜子。",
+          "action": "做一个把袜子套到脚上的动作"
+        }
+      ],
+      "realTask": "找出一双袜子，拿起其中一只说 This is my sock.，再把两只配成一双。",
+      "art": "sock",
+      "choices": [
+        "sock",
+        "shoe",
+        "shirt"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-11-26-shoe",
+        "2026-11-09-hand"
+      ]
+    },
+    {
+      "id": "2026-11-28-delivery",
+      "date": "2026-11-28",
+      "type": "delivery",
+      "theme": "出门穿衣小队",
+      "title": "出门准备大挑战",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-11-23-hat",
+        "2026-11-24-shirt",
+        "2026-11-25-coat",
+        "2026-11-26-shoe",
+        "2026-11-27-sock"
+      ],
+      "growthStageIds": [
+        "hat-delivery",
+        "shirt-delivery",
+        "coat-delivery",
+        "shoe-delivery",
+        "sock-delivery"
+      ],
+      "missions": [
+        {
+          "word": "hat",
+          "options": [
+            "shirt",
+            "hat",
+            "shoe"
+          ],
+          "target": "门口衣帽架",
+          "before": "衣帽架顶端空空的，还少一顶帽子。",
+          "after": "帽子稳稳放好，出门装备多了一件。",
+          "instruction": "Find the hat.",
+          "help": "找到帽子，把它送到门口衣帽架。"
+        },
+        {
+          "word": "shirt",
+          "options": [
+            "coat",
+            "sock",
+            "shirt"
+          ],
+          "target": "上衣抽屉",
+          "before": "上衣抽屉打开着，里面还没有今天的衣服。",
+          "after": "上衣叠好放进去，抽屉变得整整齐齐。",
+          "instruction": "Find the shirt.",
+          "help": "找到上衣，把它送到上衣抽屉。"
+        },
+        {
+          "word": "coat",
+          "options": [
+            "coat",
+            "hat",
+            "sock"
+          ],
+          "target": "外套挂钩",
+          "before": "墙上的挂钩空着，冷天装备还没准备好。",
+          "after": "外套挂上挂钩，暖和的装备准备完成。",
+          "instruction": "Find the coat.",
+          "help": "找到外套，把它送到外套挂钩。"
+        },
+        {
+          "word": "shoe",
+          "options": [
+            "sock",
+            "shoe",
+            "shirt"
+          ],
+          "target": "门边鞋柜",
+          "before": "鞋柜前留着一个空位，还少一只鞋。",
+          "after": "鞋子放进空位，鞋柜恢复整洁。",
+          "instruction": "Find the shoe.",
+          "help": "找到鞋，把它送到门边鞋柜。"
+        },
+        {
+          "word": "sock",
+          "options": [
+            "hat",
+            "coat",
+            "sock"
+          ],
+          "target": "袜子小篮",
+          "before": "小篮子里空空的，还没有袜子。",
+          "after": "袜子放进篮子，穿衣用品都收好了。",
+          "instruction": "Find the sock.",
+          "help": "找到袜子，把它送到袜子小篮。"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-delivery",
+      "date": "2026-11-29",
+      "type": "delivery",
+      "theme": "出门穿衣小队",
+      "title": "衣物小镇整理日",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-11-23-hat",
+        "2026-11-24-shirt",
+        "2026-11-25-coat",
+        "2026-11-26-shoe",
+        "2026-11-27-sock"
+      ],
+      "growthStageIds": [
+        "hat-delivery",
+        "shirt-delivery",
+        "coat-delivery",
+        "shoe-delivery",
+        "sock-delivery"
+      ],
+      "missions": [
+        {
+          "word": "hat",
+          "options": [
+            "hat",
+            "coat",
+            "sock"
+          ],
+          "target": "阳光帽子铺",
+          "before": "帽子铺的展示台空着，客人还没看到新帽子。",
+          "after": "帽子摆上展示台，阳光下的店铺亮起来。",
+          "instruction": "Find the hat.",
+          "help": "找到帽子，把它送到阳光帽子铺。"
+        },
+        {
+          "word": "shirt",
+          "options": [
+            "shoe",
+            "shirt",
+            "hat"
+          ],
+          "target": "彩色上衣店",
+          "before": "上衣店的衣架空着，橱窗显得有点单调。",
+          "after": "上衣挂上衣架，橱窗有了漂亮的颜色。",
+          "instruction": "Find the shirt.",
+          "help": "找到上衣，把它送到彩色上衣店。"
+        },
+        {
+          "word": "coat",
+          "options": [
+            "shirt",
+            "sock",
+            "coat"
+          ],
+          "target": "冬日衣物屋",
+          "before": "衣物屋的保暖区空着，还没迎来暖外套。",
+          "after": "外套放进保暖区，冬日衣物屋准备开门。",
+          "instruction": "Find the coat.",
+          "help": "找到外套，把它送到冬日衣物屋。"
+        },
+        {
+          "word": "shoe",
+          "options": [
+            "shoe",
+            "hat",
+            "coat"
+          ],
+          "target": "小镇鞋子店",
+          "before": "鞋子店的架子少了一件商品，位置还空着。",
+          "after": "鞋子摆到架子上，店铺陈列完整了。",
+          "instruction": "Find the shoe.",
+          "help": "找到鞋，把它送到小镇鞋子店。"
+        },
+        {
+          "word": "sock",
+          "options": [
+            "coat",
+            "shirt",
+            "sock"
+          ],
+          "target": "配对袜子屋",
+          "before": "袜子屋的配对盒还空着，彩色格子没有亮。",
+          "after": "袜子进入配对盒，彩色格子一格格亮起。",
+          "instruction": "Find the sock.",
+          "help": "找到袜子，把它送到配对袜子屋。"
+        }
+      ]
     }
   ]
 }
-
