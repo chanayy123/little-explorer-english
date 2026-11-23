@@ -2730,6 +2730,364 @@
           "help": "找到袜子，把它送到配对袜子屋。"
         }
       ]
+    },
+    {
+      "id": "2026-11-30-cup",
+      "date": "2026-11-30",
+      "type": "word",
+      "theme": "早餐餐桌小队",
+      "title": "拿起小杯子",
+      "word": "cup",
+      "meaning": "杯子",
+      "ipa": "/kʌp/",
+      "phonics": "cup 开头读清 c，u 发短短的 /ʌ/，最后读清 p。",
+      "context": "用来装水、牛奶或其他饮品的小杯子，可以叫 cup。",
+      "phrases": [
+        {
+          "text": "This is my cup.",
+          "translation": "这是我的杯子。",
+          "action": "指一指自己的杯子"
+        },
+        {
+          "text": "I drink from my cup.",
+          "translation": "我用杯子喝东西。",
+          "action": "做一个双手拿杯子喝水的动作"
+        }
+      ],
+      "realTask": "找一个安全的空杯子，指着说 This is my cup.，再做喝水动作。",
+      "art": "cup",
+      "choices": [
+        "cup",
+        "plate",
+        "spoon"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-11-27-sock",
+        "2026-10-30-milk"
+      ]
+    },
+    {
+      "id": "2026-12-01-plate",
+      "date": "2026-12-01",
+      "type": "word",
+      "theme": "早餐餐桌小队",
+      "title": "摆好小盘子",
+      "word": "plate",
+      "meaning": "盘子",
+      "ipa": "/pleɪt/",
+      "phonics": "plate 开头把 p 和 l 连起来读，a 在这里发 /eɪ/，最后读清 t。",
+      "context": "吃饭时用来盛面包、水果或菜的盘子，可以叫 plate。",
+      "phrases": [
+        {
+          "text": "This is a plate.",
+          "translation": "这是一个盘子。",
+          "action": "双手轻轻托住盘子"
+        },
+        {
+          "text": "I put food on the plate.",
+          "translation": "我把食物放在盘子里。",
+          "action": "做一个把食物放进盘子的动作"
+        }
+      ],
+      "realTask": "找一个安全的空盘子，轻轻托住它，说 This is a plate.。",
+      "art": "plate",
+      "choices": [
+        "plate",
+        "cup",
+        "bread"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-11-30-cup",
+        "2026-10-29-apple"
+      ]
+    },
+    {
+      "id": "2026-12-02-spoon",
+      "date": "2026-12-02",
+      "type": "word",
+      "theme": "早餐餐桌小队",
+      "title": "找到小勺子",
+      "word": "spoon",
+      "meaning": "勺子",
+      "ipa": "/spuːn/",
+      "phonics": "spoon 开头把 s 和 p 连起来读，oo 发长长的 /uː/，最后读清 n。",
+      "context": "吃粥、汤或酸奶时用的小勺子，可以叫 spoon。",
+      "phrases": [
+        {
+          "text": "This is a spoon.",
+          "translation": "这是一把勺子。",
+          "action": "指一指勺子"
+        },
+        {
+          "text": "I eat with a spoon.",
+          "translation": "我用勺子吃东西。",
+          "action": "做一个用勺子吃东西的动作"
+        }
+      ],
+      "realTask": "找一把安全的小勺子，指着说 This is a spoon.，再做舀东西的动作。",
+      "art": "spoon",
+      "choices": [
+        "spoon",
+        "plate",
+        "egg"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-01-plate",
+        "2026-10-27-table"
+      ]
+    },
+    {
+      "id": "2026-12-03-bread",
+      "date": "2026-12-03",
+      "type": "word",
+      "theme": "早餐餐桌小队",
+      "title": "闻闻香香的面包",
+      "word": "bread",
+      "meaning": "面包",
+      "ipa": "/bred/",
+      "phonics": "bread 开头把 b 和 r 连起来读，ea 在这里发短短的 /e/，最后读清 d。",
+      "context": "早餐常见、松软香香的面包，可以叫 bread。",
+      "phrases": [
+        {
+          "text": "This is bread.",
+          "translation": "这是面包。",
+          "action": "指一指面包或面包图片"
+        },
+        {
+          "text": "I like bread.",
+          "translation": "我喜欢面包。",
+          "action": "双手轻轻放在胸前点点头"
+        }
+      ],
+      "realTask": "找一片面包或面包图片，指着说 This is bread.。",
+      "art": "bread",
+      "choices": [
+        "bread",
+        "egg",
+        "cup"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-02-spoon",
+        "2026-10-29-apple"
+      ]
+    },
+    {
+      "id": "2026-12-04-egg",
+      "date": "2026-12-04",
+      "type": "word",
+      "theme": "早餐餐桌小队",
+      "title": "发现圆圆的鸡蛋",
+      "word": "egg",
+      "meaning": "鸡蛋",
+      "ipa": "/eɡ/",
+      "phonics": "egg 开头的 e 发短短的 /e/，最后的 gg 读清 /ɡ/。",
+      "context": "早餐里常见、外壳圆圆的鸡蛋，可以叫 egg。",
+      "phrases": [
+        {
+          "text": "This is an egg.",
+          "translation": "这是一个鸡蛋。",
+          "action": "双手比出一个小圆形"
+        },
+        {
+          "text": "The egg is small.",
+          "translation": "这个鸡蛋很小。",
+          "action": "用两只手指比出小小的样子"
+        }
+      ],
+      "realTask": "找一个鸡蛋或鸡蛋图片，双手比出圆形，说 This is an egg.。",
+      "art": "egg",
+      "choices": [
+        "egg",
+        "bread",
+        "spoon"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-03-bread",
+        "2026-11-02-cat"
+      ]
+    },
+    {
+      "id": "2026-12-05-delivery",
+      "date": "2026-12-05",
+      "type": "delivery",
+      "theme": "早餐餐桌小队",
+      "title": "早餐桌准备行动",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-11-30-cup",
+        "2026-12-01-plate",
+        "2026-12-02-spoon",
+        "2026-12-03-bread",
+        "2026-12-04-egg"
+      ],
+      "growthStageIds": [
+        "cup-delivery",
+        "plate-delivery",
+        "spoon-delivery",
+        "bread-delivery",
+        "egg-delivery"
+      ],
+      "missions": [
+        {
+          "word": "cup",
+          "options": [
+            "plate",
+            "cup",
+            "spoon"
+          ],
+          "target": "饮品位置",
+          "before": "餐垫旁边空空的，还没有放好喝水的杯子。",
+          "after": "杯子放到饮品位置，早餐桌多了一件用品。",
+          "instruction": "Find the cup.",
+          "help": "找到杯子，把它送到饮品位置。"
+        },
+        {
+          "word": "plate",
+          "options": [
+            "bread",
+            "spoon",
+            "plate"
+          ],
+          "target": "主餐位置",
+          "before": "主餐位置还空着，食物没有地方摆放。",
+          "after": "盘子稳稳放好，早餐可以开始摆盘。",
+          "instruction": "Find the plate.",
+          "help": "找到盘子，把它送到主餐位置。"
+        },
+        {
+          "word": "spoon",
+          "options": [
+            "spoon",
+            "egg",
+            "cup"
+          ],
+          "target": "餐具小垫",
+          "before": "餐具小垫上还少一把勺子。",
+          "after": "勺子摆在小垫上，餐具准备完成。",
+          "instruction": "Find the spoon.",
+          "help": "找到勺子，把它送到餐具小垫。"
+        },
+        {
+          "word": "bread",
+          "options": [
+            "egg",
+            "bread",
+            "plate"
+          ],
+          "target": "面包小篮",
+          "before": "面包篮空空的，还没有香香的早餐。",
+          "after": "面包放进小篮，早餐桌闻起来更香了。",
+          "instruction": "Find the bread.",
+          "help": "找到面包，把它送到面包小篮。"
+        },
+        {
+          "word": "egg",
+          "options": [
+            "cup",
+            "plate",
+            "egg"
+          ],
+          "target": "鸡蛋小托盘",
+          "before": "小托盘上留着一个圆圆的空位。",
+          "after": "鸡蛋放到托盘里，早餐食物准备齐了。",
+          "instruction": "Find the egg.",
+          "help": "找到鸡蛋，把它送到鸡蛋小托盘。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-delivery",
+      "date": "2026-12-06",
+      "type": "delivery",
+      "theme": "早餐餐桌小队",
+      "title": "早餐小店开门啦",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-11-30-cup",
+        "2026-12-01-plate",
+        "2026-12-02-spoon",
+        "2026-12-03-bread",
+        "2026-12-04-egg"
+      ],
+      "growthStageIds": [
+        "cup-delivery",
+        "plate-delivery",
+        "spoon-delivery",
+        "bread-delivery",
+        "egg-delivery"
+      ],
+      "missions": [
+        {
+          "word": "cup",
+          "options": [
+            "egg",
+            "cup",
+            "plate"
+          ],
+          "target": "果汁小柜台",
+          "before": "小柜台还没有饮品容器，客人正在等待。",
+          "after": "杯子摆上柜台，饮品角准备营业。",
+          "instruction": "Find the cup.",
+          "help": "找到杯子，把它送到果汁小柜台。"
+        },
+        {
+          "word": "plate",
+          "options": [
+            "plate",
+            "spoon",
+            "bread"
+          ],
+          "target": "点心展示台",
+          "before": "展示台空着，点心还没有合适的位置。",
+          "after": "盘子放上展示台，点心区变得整洁漂亮。",
+          "instruction": "Find the plate.",
+          "help": "找到盘子，把它送到点心展示台。"
+        },
+        {
+          "word": "spoon",
+          "options": [
+            "cup",
+            "egg",
+            "spoon"
+          ],
+          "target": "酸奶搅拌站",
+          "before": "搅拌站缺少餐具，还不能开始工作。",
+          "after": "勺子来到搅拌站，酸奶可以轻轻拌匀。",
+          "instruction": "Find the spoon.",
+          "help": "找到勺子，把它送到酸奶搅拌站。"
+        },
+        {
+          "word": "bread",
+          "options": [
+            "spoon",
+            "bread",
+            "egg"
+          ],
+          "target": "烘焙展示窗",
+          "before": "展示窗里空空的，还没有早餐主角。",
+          "after": "面包摆进展示窗，小店有了香喷喷的招牌。",
+          "instruction": "Find the bread.",
+          "help": "找到面包，把它送到烘焙展示窗。"
+        },
+        {
+          "word": "egg",
+          "options": [
+            "bread",
+            "plate",
+            "egg"
+          ],
+          "target": "营养早餐盘",
+          "before": "早餐盘里还少一样圆圆的食物。",
+          "after": "鸡蛋放进早餐盘，营养早餐搭配完成。",
+          "instruction": "Find the egg.",
+          "help": "找到鸡蛋，把它送到营养早餐盘。"
+        }
+      ]
     }
   ]
 }
