@@ -3088,6 +3088,364 @@
           "help": "找到鸡蛋，把它送到营养早餐盘。"
         }
       ]
+    },
+    {
+      "id": "2026-12-07-bike",
+      "date": "2026-12-07",
+      "type": "word",
+      "theme": "公园运动小队",
+      "title": "骑上小自行车",
+      "word": "bike",
+      "meaning": "自行车",
+      "ipa": "/baɪk/",
+      "phonics": "bike 开头读清 b，i 和结尾不发音的 e 让中间读 /aɪ/，最后读清 k。",
+      "context": "公园里骑的自行车、家里的儿童自行车，都可以叫 bike。",
+      "phrases": [
+        {
+          "text": "This is my bike.",
+          "translation": "这是我的自行车。",
+          "action": "指一指自行车或自行车图片"
+        },
+        {
+          "text": "I ride my bike.",
+          "translation": "我骑自行车。",
+          "action": "双手假装扶住车把"
+        }
+      ],
+      "realTask": "找一辆玩具自行车或自行车图片，指着说 This is my bike.。",
+      "art": "bike",
+      "choices": [
+        "bike",
+        "kite",
+        "swing"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-04-egg",
+        "2026-11-26-shoe"
+      ]
+    },
+    {
+      "id": "2026-12-08-kite",
+      "date": "2026-12-08",
+      "type": "word",
+      "theme": "公园运动小队",
+      "title": "风筝飞上天空",
+      "word": "kite",
+      "meaning": "风筝",
+      "ipa": "/kaɪt/",
+      "phonics": "kite 开头读清 k，i 和结尾不发音的 e 让中间读 /aɪ/，最后读清 t。",
+      "context": "有风时牵着线、可以飞到天空中的风筝，叫 kite。",
+      "phrases": [
+        {
+          "text": "This is a kite.",
+          "translation": "这是一个风筝。",
+          "action": "指一指风筝或风筝图片"
+        },
+        {
+          "text": "The kite is high.",
+          "translation": "风筝飞得很高。",
+          "action": "抬起手指向高处"
+        }
+      ],
+      "realTask": "在纸上画一个风筝，指着它说 This is a kite.。",
+      "art": "kite",
+      "choices": [
+        "kite",
+        "bike",
+        "slide"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-07-bike",
+        "2026-11-19-wind"
+      ]
+    },
+    {
+      "id": "2026-12-09-park",
+      "date": "2026-12-09",
+      "type": "word",
+      "theme": "公园运动小队",
+      "title": "来到绿色公园",
+      "word": "park",
+      "meaning": "公园",
+      "ipa": "/pɑːrk/",
+      "phonics": "park 开头读清 p，ar 连起来读较长的 /ɑːr/，最后读清 k。",
+      "context": "有草地、树木和游戏设施的公共休闲场所，可以叫 park。",
+      "phrases": [
+        {
+          "text": "This is a park.",
+          "translation": "这是一个公园。",
+          "action": "指一指公园图片"
+        },
+        {
+          "text": "I play in the park.",
+          "translation": "我在公园里玩。",
+          "action": "做一个开心玩耍的动作"
+        }
+      ],
+      "realTask": "找一张公园图片，指着说 This is a park.，再说 I play in the park.。",
+      "art": "park",
+      "choices": [
+        "park",
+        "swing",
+        "kite"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-08-kite",
+        "2026-10-12-tree"
+      ]
+    },
+    {
+      "id": "2026-12-10-swing",
+      "date": "2026-12-10",
+      "type": "word",
+      "theme": "公园运动小队",
+      "title": "秋千轻轻摇",
+      "word": "swing",
+      "meaning": "秋千；荡秋千",
+      "ipa": "/swɪŋ/",
+      "phonics": "swing 开头把 s 和 w 连起来读，i 发短短的 /ɪ/，结尾 ng 读 /ŋ/。",
+      "context": "公园里吊着座板、可以前后摇动的秋千，叫 swing。",
+      "phrases": [
+        {
+          "text": "This is a swing.",
+          "translation": "这是一个秋千。",
+          "action": "双手比出两根秋千绳"
+        },
+        {
+          "text": "I play on the swing.",
+          "translation": "我在秋千上玩。",
+          "action": "身体轻轻前后摇一摇"
+        }
+      ],
+      "realTask": "画一个有两根绳和座板的秋千，指着说 This is a swing.。",
+      "art": "swing",
+      "choices": [
+        "swing",
+        "slide",
+        "park"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-09-park",
+        "2026-10-28-chair"
+      ]
+    },
+    {
+      "id": "2026-12-11-slide",
+      "date": "2026-12-11",
+      "type": "word",
+      "theme": "公园运动小队",
+      "title": "滑下小滑梯",
+      "word": "slide",
+      "meaning": "滑梯；滑动",
+      "ipa": "/slaɪd/",
+      "phonics": "slide 开头把 s 和 l 连起来读，i 和结尾不发音的 e 让中间读 /aɪ/，最后读清 d。",
+      "context": "公园里从高处坐着滑下来的游戏设施，叫 slide。",
+      "phrases": [
+        {
+          "text": "This is a slide.",
+          "translation": "这是一个滑梯。",
+          "action": "手指画出向下的斜线"
+        },
+        {
+          "text": "I go down the slide.",
+          "translation": "我从滑梯上滑下来。",
+          "action": "手掌沿斜线向下滑"
+        }
+      ],
+      "realTask": "画一个小滑梯，用手指沿着斜坡向下滑，再说 I go down the slide.。",
+      "art": "slide",
+      "choices": [
+        "slide",
+        "swing",
+        "bike"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-10-swing",
+        "2026-11-26-shoe"
+      ]
+    },
+    {
+      "id": "2026-12-12-delivery",
+      "date": "2026-12-12",
+      "type": "delivery",
+      "theme": "公园运动小队",
+      "title": "公园开门准备行动",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-12-07-bike",
+        "2026-12-08-kite",
+        "2026-12-09-park",
+        "2026-12-10-swing",
+        "2026-12-11-slide"
+      ],
+      "growthStageIds": [
+        "bike-delivery",
+        "kite-delivery",
+        "park-delivery",
+        "swing-delivery",
+        "slide-delivery"
+      ],
+      "missions": [
+        {
+          "word": "bike",
+          "options": [
+            "kite",
+            "bike",
+            "slide"
+          ],
+          "target": "自行车停车区",
+          "before": "停车架空空的，还没有自行车到位。",
+          "after": "自行车停进车架，骑行区域准备好了。",
+          "instruction": "Find the bike.",
+          "help": "找到自行车，把它送到自行车停车区。"
+        },
+        {
+          "word": "kite",
+          "options": [
+            "park",
+            "swing",
+            "kite"
+          ],
+          "target": "微风草地",
+          "before": "草地上只有轻轻的风，还没有风筝飞起来。",
+          "after": "风筝来到草地上空，彩色尾巴随风摆动。",
+          "instruction": "Find the kite.",
+          "help": "找到风筝，把它送到微风草地。"
+        },
+        {
+          "word": "park",
+          "options": [
+            "park",
+            "slide",
+            "bike"
+          ],
+          "target": "小镇导览图",
+          "before": "导览图上少了一块绿色休闲地点。",
+          "after": "公园标记出现在地图上，大家知道去哪里集合了。",
+          "instruction": "Find the park.",
+          "help": "找到公园，把它送到小镇导览图。"
+        },
+        {
+          "word": "swing",
+          "options": [
+            "kite",
+            "swing",
+            "park"
+          ],
+          "target": "秋千游戏区",
+          "before": "游戏区的横架下面空空的，还不能轻轻摇摆。",
+          "after": "秋千装好以后，游戏区多了一个快乐座位。",
+          "instruction": "Find the swing.",
+          "help": "找到秋千，把它送到秋千游戏区。"
+        },
+        {
+          "word": "slide",
+          "options": [
+            "slide",
+            "bike",
+            "kite"
+          ],
+          "target": "滑梯探险角",
+          "before": "探险角只有台阶，还少一条向下的滑道。",
+          "after": "滑梯安装完成，探险角可以安全滑下来了。",
+          "instruction": "Find the slide.",
+          "help": "找到滑梯，把它送到滑梯探险角。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-delivery",
+      "date": "2026-12-13",
+      "type": "delivery",
+      "theme": "公园运动小队",
+      "title": "周末游园派送队",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-12-07-bike",
+        "2026-12-08-kite",
+        "2026-12-09-park",
+        "2026-12-10-swing",
+        "2026-12-11-slide"
+      ],
+      "growthStageIds": [
+        "bike-delivery",
+        "kite-delivery",
+        "park-delivery",
+        "swing-delivery",
+        "slide-delivery"
+      ],
+      "missions": [
+        {
+          "word": "bike",
+          "options": [
+            "swing",
+            "park",
+            "bike"
+          ],
+          "target": "亲子骑行起点",
+          "before": "起点线已经画好，还没有骑行工具。",
+          "after": "自行车来到起点，亲子骑行可以出发了。",
+          "instruction": "Find the bike.",
+          "help": "找到自行车，把它送到亲子骑行起点。"
+        },
+        {
+          "word": "kite",
+          "options": [
+            "kite",
+            "slide",
+            "swing"
+          ],
+          "target": "彩旗天空区",
+          "before": "天空区蓝蓝的，还少一个会飞的彩色伙伴。",
+          "after": "风筝飞到彩旗上方，天空变得更热闹了。",
+          "instruction": "Find the kite.",
+          "help": "找到风筝，把它送到彩旗天空区。"
+        },
+        {
+          "word": "park",
+          "options": [
+            "bike",
+            "park",
+            "kite"
+          ],
+          "target": "周末集合点",
+          "before": "集合牌旁边还没有完整的游园地点。",
+          "after": "公园布置完成，大家在集合点看见了整片绿地。",
+          "instruction": "Find the park.",
+          "help": "找到公园，把它送到周末集合点。"
+        },
+        {
+          "word": "swing",
+          "options": [
+            "slide",
+            "bike",
+            "swing"
+          ],
+          "target": "快乐游戏站",
+          "before": "游戏站的座位还没有挂到横架上。",
+          "after": "秋千挂好以后，座位开始轻轻摇动。",
+          "instruction": "Find the swing.",
+          "help": "找到秋千，把它送到快乐游戏站。"
+        },
+        {
+          "word": "slide",
+          "options": [
+            "park",
+            "slide",
+            "kite"
+          ],
+          "target": "勇气闯关站",
+          "before": "闯关站有高台，却没有向下的出口。",
+          "after": "滑梯接上高台，勇气闯关路线完成了。",
+          "instruction": "Find the slide.",
+          "help": "找到滑梯，把它送到勇气闯关站。"
+        }
+      ]
     }
   ]
 }
