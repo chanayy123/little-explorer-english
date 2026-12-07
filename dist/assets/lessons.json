@@ -3446,6 +3446,324 @@
           "help": "找到滑梯，把它送到勇气闯关站。"
         }
       ]
+    },
+    {
+      "id": "2026-12-14-bed",
+      "date": "2026-12-14",
+      "type": "word",
+      "theme": "温馨房间小队",
+      "title": "找到舒服的小床",
+      "word": "bed",
+      "meaning": "床",
+      "ipa": "/bed/",
+      "phonics": "bed 开头读清 b，中间的 e 发短短的 /e/，最后读清 d。",
+      "context": "晚上睡觉、早上起床时使用的床，可以叫 bed。",
+      "phrases": [
+        {
+          "text": "This is my bed.",
+          "translation": "这是我的床。",
+          "action": "指一指床或床的图片"
+        },
+        {
+          "text": "I sleep in my bed.",
+          "translation": "我在床上睡觉。",
+          "action": "双手合在脸旁做睡觉动作"
+        }
+      ],
+      "realTask": "走到自己的床边，轻轻拍拍床，说 This is my bed.。",
+      "art": "bed",
+      "choices": [
+        "bed",
+        "lamp",
+        "clock"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-11-slide",
+        "2026-10-13-house"
+      ]
+    },
+    {
+      "id": "2026-12-15-lamp",
+      "date": "2026-12-15",
+      "type": "word",
+      "theme": "温馨房间小队",
+      "title": "点亮床边小灯",
+      "word": "lamp",
+      "meaning": "灯；台灯",
+      "ipa": "/læmp/",
+      "phonics": "lamp 开头读清 l，a 发 /æ/，再把 m 和 p 连起来收尾。",
+      "context": "书桌上或床边用来照亮的小灯，可以叫 lamp。",
+      "phrases": [
+        {
+          "text": "This is a lamp.",
+          "translation": "这是一盏灯。",
+          "action": "指一指台灯或灯的图片"
+        },
+        {
+          "text": "Turn on the lamp.",
+          "translation": "打开这盏灯。",
+          "action": "假装按一下开关"
+        }
+      ],
+      "realTask": "找一盏安全的小灯，只做指认不开关，说 This is a lamp.。",
+      "art": "lamp",
+      "choices": [
+        "lamp",
+        "window",
+        "bed"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-14-bed",
+        "2026-11-16-sun"
+      ]
+    },
+    {
+      "id": "2026-12-16-clock",
+      "date": "2026-12-16",
+      "type": "word",
+      "theme": "温馨房间小队",
+      "title": "看看房间里的时钟",
+      "word": "clock",
+      "meaning": "时钟",
+      "ipa": "/klɑːk/",
+      "phonics": "clock 开头把 c 和 l 连起来读，o 在这里发 /ɑː/，结尾 ck 一起读 /k/。",
+      "context": "墙上、桌上用来看时间的时钟，可以叫 clock。",
+      "phrases": [
+        {
+          "text": "This is a clock.",
+          "translation": "这是一个时钟。",
+          "action": "指一指时钟或时钟图片"
+        },
+        {
+          "text": "I see the clock.",
+          "translation": "我看见这个时钟。",
+          "action": "先指眼睛，再指时钟"
+        }
+      ],
+      "realTask": "找一个时钟或时钟图片，指着说 I see the clock.。",
+      "art": "clock",
+      "choices": [
+        "clock",
+        "toy",
+        "lamp"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-15-lamp",
+        "2026-11-10-eye"
+      ]
+    },
+    {
+      "id": "2026-12-17-window",
+      "date": "2026-12-17",
+      "type": "word",
+      "theme": "温馨房间小队",
+      "title": "窗外有什么",
+      "word": "window",
+      "meaning": "窗户",
+      "ipa": "/ˈwɪn.doʊ/",
+      "phonics": "window 可以分成 win 和 dow 两部分读：先读 /wɪn/，再读 /doʊ/。",
+      "context": "房间里可以看见外面、让阳光进来的窗户，叫 window。",
+      "phrases": [
+        {
+          "text": "This is a window.",
+          "translation": "这是一扇窗户。",
+          "action": "用双手比出一个方框"
+        },
+        {
+          "text": "The window is open.",
+          "translation": "窗户开着。",
+          "action": "双手从中间向两边打开"
+        }
+      ],
+      "realTask": "站在离窗户安全的位置，用双手比出方框，说 This is a window.。",
+      "art": "window",
+      "choices": [
+        "window",
+        "bed",
+        "clock"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-16-clock",
+        "2026-10-26-door"
+      ]
+    },
+    {
+      "id": "2026-12-18-toy",
+      "date": "2026-12-18",
+      "type": "word",
+      "theme": "温馨房间小队",
+      "title": "拿出喜欢的玩具",
+      "word": "toy",
+      "meaning": "玩具",
+      "ipa": "/tɔɪ/",
+      "phonics": "toy 开头读清 t，结尾 oy 合起来读 /ɔɪ/。",
+      "context": "积木、玩偶和小汽车都可以是 toy。",
+      "phrases": [
+        {
+          "text": "This is my toy.",
+          "translation": "这是我的玩具。",
+          "action": "拿起一个喜欢的玩具"
+        },
+        {
+          "text": "I play with my toy.",
+          "translation": "我玩我的玩具。",
+          "action": "做一个轻轻玩玩具的动作"
+        }
+      ],
+      "realTask": "拿一个喜欢的玩具给妈妈看，说 This is my toy.。",
+      "art": "toy",
+      "choices": [
+        "toy",
+        "clock",
+        "window"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-17-window",
+        "2026-10-22-ball"
+      ]
+    },
+    {
+      "id": "2026-12-19-delivery",
+      "date": "2026-12-19",
+      "type": "delivery",
+      "theme": "温馨房间小队",
+      "title": "房间整理行动",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-12-14-bed",
+        "2026-12-15-lamp",
+        "2026-12-16-clock",
+        "2026-12-17-window",
+        "2026-12-18-toy"
+      ],
+      "growthStageIds": [
+        "bed-delivery",
+        "lamp-delivery",
+        "clock-delivery",
+        "window-delivery",
+        "toy-delivery"
+      ],
+      "missions": [
+        {
+          "word": "bed",
+          "options": ["lamp", "bed", "toy"],
+          "target": "休息小角落",
+          "before": "休息角落空空的，还没有舒服的睡觉位置。",
+          "after": "小床摆好以后，休息角落变得安静又温暖。",
+          "instruction": "Find the bed.",
+          "help": "找到床，把它送到休息小角落。"
+        },
+        {
+          "word": "lamp",
+          "options": ["clock", "window", "lamp"],
+          "target": "床头小桌",
+          "before": "床头小桌有点暗，还少一盏小灯。",
+          "after": "台灯放到桌上，床头有了柔和的亮光。",
+          "instruction": "Find the lamp.",
+          "help": "找到灯，把它送到床头小桌。"
+        },
+        {
+          "word": "clock",
+          "options": ["clock", "toy", "bed"],
+          "target": "墙面时间站",
+          "before": "墙面时间站还是空白的，大家不知道现在几点。",
+          "after": "时钟挂好以后，房间里可以看时间了。",
+          "instruction": "Find the clock.",
+          "help": "找到时钟，把它送到墙面时间站。"
+        },
+        {
+          "word": "window",
+          "options": ["lamp", "window", "clock"],
+          "target": "阳光墙面",
+          "before": "这面墙还没有开口，阳光进不来。",
+          "after": "窗户装好以后，阳光照进了房间。",
+          "instruction": "Find the window.",
+          "help": "找到窗户，把它送到阳光墙面。"
+        },
+        {
+          "word": "toy",
+          "options": ["window", "bed", "toy"],
+          "target": "玩具收纳篮",
+          "before": "收纳篮还空着，喜欢的玩具没有回家。",
+          "after": "玩具放进篮子，房间变得整整齐齐。",
+          "instruction": "Find the toy.",
+          "help": "找到玩具，把它送到玩具收纳篮。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-delivery",
+      "date": "2026-12-20",
+      "type": "delivery",
+      "theme": "温馨房间小队",
+      "title": "玩具小屋开门啦",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-12-14-bed",
+        "2026-12-15-lamp",
+        "2026-12-16-clock",
+        "2026-12-17-window",
+        "2026-12-18-toy"
+      ],
+      "growthStageIds": [
+        "bed-delivery",
+        "lamp-delivery",
+        "clock-delivery",
+        "window-delivery",
+        "toy-delivery"
+      ],
+      "missions": [
+        {
+          "word": "bed",
+          "options": ["window", "clock", "bed"],
+          "target": "梦境小屋",
+          "before": "梦境小屋里只有软地毯，还不能舒服睡觉。",
+          "after": "小床来到屋里，梦境小屋准备好休息了。",
+          "instruction": "Find the bed.",
+          "help": "找到床，把它送到梦境小屋。"
+        },
+        {
+          "word": "lamp",
+          "options": ["lamp", "toy", "window"],
+          "target": "阅读小桌",
+          "before": "阅读小桌上的书看不清，桌面还很暗。",
+          "after": "台灯照亮桌面，阅读角可以使用了。",
+          "instruction": "Find the lamp.",
+          "help": "找到灯，把它送到阅读小桌。"
+        },
+        {
+          "word": "clock",
+          "options": ["bed", "clock", "lamp"],
+          "target": "早起提醒站",
+          "before": "提醒站还没有计时伙伴，早晨安安静静。",
+          "after": "时钟来到提醒站，早起时间有了提示。",
+          "instruction": "Find the clock.",
+          "help": "找到时钟，把它送到早起提醒站。"
+        },
+        {
+          "word": "window",
+          "options": ["toy", "lamp", "window"],
+          "target": "晨光观察台",
+          "before": "观察台看不见外面，也没有晨光。",
+          "after": "窗户打开视野，观察台看见了蓝天。",
+          "instruction": "Find the window.",
+          "help": "找到窗户，把它送到晨光观察台。"
+        },
+        {
+          "word": "toy",
+          "options": ["clock", "toy", "bed"],
+          "target": "快乐游戏角",
+          "before": "游戏角已经铺好垫子，却还没有玩具。",
+          "after": "玩具来到游戏角，小屋里有了快乐游戏。",
+          "instruction": "Find the toy.",
+          "help": "找到玩具，把它送到快乐游戏角。"
+        }
+      ]
     }
   ]
 }
