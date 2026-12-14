@@ -3764,6 +3764,324 @@
           "help": "找到玩具，把它送到快乐游戏角。"
         }
       ]
+    },
+    {
+      "id": "2026-12-21-star",
+      "date": "2026-12-21",
+      "type": "word",
+      "theme": "温暖分享小队",
+      "title": "点亮一颗小星星",
+      "word": "star",
+      "meaning": "星星",
+      "ipa": "/stɑːr/",
+      "phonics": "star 开头 st 连起来读，ar 合起来读 /ɑːr/。",
+      "context": "夜空、图画和装饰上的星星，都可以叫 star。",
+      "phrases": [
+        {
+          "text": "This is a star.",
+          "translation": "这是一颗星星。",
+          "action": "用手指在空中画一颗星"
+        },
+        {
+          "text": "The star is bright.",
+          "translation": "这颗星星很明亮。",
+          "action": "张开双手做闪闪发亮的动作"
+        }
+      ],
+      "realTask": "在纸上画一颗星星，指着它说 This is a star.。",
+      "art": "star",
+      "choices": [
+        "star",
+        "gift",
+        "card"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-18-toy",
+        "2026-11-16-sun"
+      ]
+    },
+    {
+      "id": "2026-12-22-gift",
+      "date": "2026-12-22",
+      "type": "word",
+      "theme": "温暖分享小队",
+      "title": "准备一份小礼物",
+      "word": "gift",
+      "meaning": "礼物",
+      "ipa": "/ɡɪft/",
+      "phonics": "gift 开头 g 读 /ɡ/，i 读短音 /ɪ/，最后把 ft 收紧读完。",
+      "context": "生日、节日或想表达心意时送出的礼物，可以叫 gift。",
+      "phrases": [
+        {
+          "text": "This is a gift.",
+          "translation": "这是一份礼物。",
+          "action": "双手捧出一份小礼物"
+        },
+        {
+          "text": "This gift is for Mom.",
+          "translation": "这份礼物是送给妈妈的。",
+          "action": "把双手轻轻伸向妈妈"
+        }
+      ],
+      "realTask": "拿一个安全的小物品假装礼物，捧给妈妈说 This gift is for Mom.。",
+      "art": "gift",
+      "choices": [
+        "cake",
+        "gift",
+        "star"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-21-star",
+        "2026-10-23-box"
+      ]
+    },
+    {
+      "id": "2026-12-23-card",
+      "date": "2026-12-23",
+      "type": "word",
+      "theme": "温暖分享小队",
+      "title": "做一张心意卡片",
+      "word": "card",
+      "meaning": "卡片",
+      "ipa": "/kɑːrd/",
+      "phonics": "card 开头 c 读 /k/，ar 合起来读 /ɑːr/，最后读清 d。",
+      "context": "写祝福、画图或送给家人的小卡片，可以叫 card。",
+      "phrases": [
+        {
+          "text": "This is a card.",
+          "translation": "这是一张卡片。",
+          "action": "双手比出一张小卡片"
+        },
+        {
+          "text": "I make a card.",
+          "translation": "我做一张卡片。",
+          "action": "假装在卡片上画画"
+        }
+      ],
+      "realTask": "把一张纸对折，画一个小图案，再说 I make a card.。",
+      "art": "card",
+      "choices": [
+        "card",
+        "song",
+        "gift"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-22-gift",
+        "2026-10-19-book"
+      ]
+    },
+    {
+      "id": "2026-12-24-cake",
+      "date": "2026-12-24",
+      "type": "word",
+      "theme": "温暖分享小队",
+      "title": "画一个香香蛋糕",
+      "word": "cake",
+      "meaning": "蛋糕",
+      "ipa": "/keɪk/",
+      "phonics": "cake 里的 a_e 组合读 /eɪ/，前后的 c 和 k 都读 /k/，结尾 e 不单独发音。",
+      "context": "生日或分享点心时吃的蛋糕，可以叫 cake。",
+      "phrases": [
+        {
+          "text": "This is a cake.",
+          "translation": "这是一个蛋糕。",
+          "action": "双手比出一个圆圆的蛋糕"
+        },
+        {
+          "text": "I like this cake.",
+          "translation": "我喜欢这个蛋糕。",
+          "action": "微笑着竖起大拇指"
+        }
+      ],
+      "realTask": "画一个喜欢的蛋糕，指着它说 I like this cake.。",
+      "art": "cake",
+      "choices": [
+        "gift",
+        "cake",
+        "song"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-23-card",
+        "2026-12-03-bread"
+      ]
+    },
+    {
+      "id": "2026-12-25-song",
+      "date": "2026-12-25",
+      "type": "word",
+      "theme": "温暖分享小队",
+      "title": "唱一首快乐小歌",
+      "word": "song",
+      "meaning": "歌曲；歌",
+      "ipa": "/sɔːŋ/",
+      "phonics": "song 开头 s 读 /s/，o 读 /ɔː/，结尾 ng 合起来读 /ŋ/。",
+      "context": "跟着音乐唱出来的一首歌，可以叫 song。",
+      "phrases": [
+        {
+          "text": "This is a song.",
+          "translation": "这是一首歌。",
+          "action": "一只手放在耳边听音乐"
+        },
+        {
+          "text": "I sing the song.",
+          "translation": "我唱这首歌。",
+          "action": "拿起想象中的小话筒唱歌"
+        }
+      ],
+      "realTask": "哼唱一句熟悉的儿童歌曲，再说 I sing the song.。",
+      "art": "song",
+      "choices": [
+        "star",
+        "card",
+        "song"
+      ],
+      "minutes": "8～10",
+      "reviewOf": [
+        "2026-12-24-cake",
+        "2026-11-11-ear"
+      ]
+    },
+    {
+      "id": "2026-12-26-delivery",
+      "date": "2026-12-26",
+      "type": "delivery",
+      "theme": "温暖分享小队",
+      "title": "冬日分享准备行动",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-12-21-star",
+        "2026-12-22-gift",
+        "2026-12-23-card",
+        "2026-12-24-cake",
+        "2026-12-25-song"
+      ],
+      "growthStageIds": [
+        "star-delivery",
+        "gift-delivery",
+        "card-delivery",
+        "cake-delivery",
+        "song-delivery"
+      ],
+      "missions": [
+        {
+          "word": "star",
+          "options": ["gift", "star", "card"],
+          "target": "夜空装饰板",
+          "before": "装饰板还是暗暗的，天空里没有亮点。",
+          "after": "星星挂好以后，夜空装饰板闪亮起来。",
+          "instruction": "Find the star.",
+          "help": "找到星星，把它送到夜空装饰板。"
+        },
+        {
+          "word": "gift",
+          "options": ["cake", "song", "gift"],
+          "target": "分享小桌",
+          "before": "分享小桌空空的，还没有准备惊喜。",
+          "after": "礼物放到桌上，分享惊喜准备好了。",
+          "instruction": "Find the gift.",
+          "help": "找到礼物，把它送到分享小桌。"
+        },
+        {
+          "word": "card",
+          "options": ["card", "star", "cake"],
+          "target": "祝福邮箱",
+          "before": "祝福邮箱里还没有收到温暖的话。",
+          "after": "卡片送进邮箱，温暖的祝福出发了。",
+          "instruction": "Find the card.",
+          "help": "找到卡片，把它送到祝福邮箱。"
+        },
+        {
+          "word": "cake",
+          "options": ["song", "gift", "cake"],
+          "target": "点心展示台",
+          "before": "展示台已经擦干净，却还没有点心。",
+          "after": "蛋糕摆上展示台，分享点心准备好了。",
+          "instruction": "Find the cake.",
+          "help": "找到蛋糕，把它送到点心展示台。"
+        },
+        {
+          "word": "song",
+          "options": ["star", "song", "card"],
+          "target": "音乐小舞台",
+          "before": "小舞台安安静静，还没有快乐的声音。",
+          "after": "歌曲来到舞台，快乐的音乐响起来了。",
+          "instruction": "Find the song.",
+          "help": "找到歌曲，把它送到音乐小舞台。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-delivery",
+      "date": "2026-12-27",
+      "type": "delivery",
+      "theme": "温暖分享小队",
+      "title": "温暖小聚会开场啦",
+      "minutes": "5～8",
+      "reviewOf": [
+        "2026-12-21-star",
+        "2026-12-22-gift",
+        "2026-12-23-card",
+        "2026-12-24-cake",
+        "2026-12-25-song"
+      ],
+      "growthStageIds": [
+        "star-delivery",
+        "gift-delivery",
+        "card-delivery",
+        "cake-delivery",
+        "song-delivery"
+      ],
+      "missions": [
+        {
+          "word": "star",
+          "options": ["song", "card", "star"],
+          "target": "闪亮入口",
+          "before": "入口还没有装饰，看起来有点普通。",
+          "after": "星星点亮入口，小聚会变得闪闪发光。",
+          "instruction": "Find the star.",
+          "help": "找到星星，把它送到闪亮入口。"
+        },
+        {
+          "word": "gift",
+          "options": ["gift", "cake", "star"],
+          "target": "惊喜小角落",
+          "before": "小角落里只有软垫，还没有惊喜。",
+          "after": "礼物来到角落，惊喜已经藏好了。",
+          "instruction": "Find the gift.",
+          "help": "找到礼物，把它送到惊喜小角落。"
+        },
+        {
+          "word": "card",
+          "options": ["cake", "card", "song"],
+          "target": "友谊祝福墙",
+          "before": "祝福墙还是空白的，没有留下心意。",
+          "after": "卡片贴上墙，友谊祝福墙有了温暖心意。",
+          "instruction": "Find the card.",
+          "help": "找到卡片，把它送到友谊祝福墙。"
+        },
+        {
+          "word": "cake",
+          "options": ["star", "gift", "cake"],
+          "target": "甜点分享桌",
+          "before": "分享桌上只有盘子，还没有香香的点心。",
+          "after": "蛋糕摆好以后，甜点分享桌可以开动了。",
+          "instruction": "Find the cake.",
+          "help": "找到蛋糕，把它送到甜点分享桌。"
+        },
+        {
+          "word": "song",
+          "options": ["card", "song", "gift"],
+          "target": "快乐合唱台",
+          "before": "合唱台已经亮灯，却还没有歌声。",
+          "after": "歌曲来到合唱台，大家可以一起唱起来了。",
+          "instruction": "Find the song.",
+          "help": "找到歌曲，把它送到快乐合唱台。"
+        }
+      ]
     }
   ]
 }
